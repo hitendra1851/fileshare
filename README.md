@@ -1,6 +1,15 @@
 # fileshare
 
-## zl_farmer-d_000.pst: Verdiq re-run vs Relativity (17 Dec 2026)
+## zl_farmer-d_000.pst: Verdiq re-run after the reconciliation (20 Dec 2026)
+
+Folder [`farmer-d_000-rerun`](farmer-d_000-rerun):
+
+- [Verdiq-vs-Relativity-farmer-d_000-rerun.md](farmer-d_000-rerun/Verdiq-vs-Relativity-farmer-d_000-rerun.md): the comparison report (what changed per gap)
+- `farmer-unique-records.csv`: the 11,062 unique documents
+- `farmer-duplicate-records.csv`: the 20,699 suppressed duplicates, each linked to the unique document it duplicates
+- `farmer-exceptions.csv`: all 714 processing exceptions
+
+## zl_farmer-d_000.pst: first Verdiq run vs Relativity (17 Dec 2026)
 
 Folder [`farmer-d_000`](farmer-d_000):
 
