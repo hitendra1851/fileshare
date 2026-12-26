@@ -1,5 +1,12 @@
 # fileshare
 
+## zl_farmer-d_000.pst: nested items inside attachments, gap 3 (26 Dec 2026)
+
+Folder [`farmer-d_000-gap3`](farmer-d_000-gap3):
+
+- [Verdiq-vs-Relativity-farmer-d_000-gap3.md](farmer-d_000-gap3/Verdiq-vs-Relativity-farmer-d_000-gap3.md): the report (gap went from -331 items to +21)
+- `farmer-nested-objects.csv`: the 153 embedded objects now extracted from legacy Office attachments, with their parents and the number of duplicate copies
+
 ## zl_farmer-d_000.pst: Verdiq re-run after the reconciliation (20 Dec 2026)
 
 Folder [`farmer-d_000-rerun`](farmer-d_000-rerun):
